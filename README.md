@@ -147,3 +147,18 @@ python llm_auditor.py
 ## 6.End-to-End Demo Run (Logged Outputs)
 
 ### 1. Phase 1: Automated Collection, Auto-Labeling & COCO Schema Validation
+<img width="737" height="637" alt="Screenshot 2026-12-04 004700" src="https://github.com/user-attachments/assets/00eb2470-ee98-4bda-8d93-8cf31a3fe01d" />
+
+### 2. Phase 1 & 2: OpenCV Geometric Preprocessing & PyTorch DataLoader Check
+<img width="846" height="122" alt="Screenshot 2026-12-04 004915" src="https://github.com/user-attachments/assets/5f2dd1c1-1f2d-4156-b8c9-46f4dd498130" />
+
+### 3. Custom CNN Training Loop (with Early Stopping & TensorBoard) Plaintext
+<img width="885" height="522" alt="Screenshot 2026-12-04 005025" src="https://github.com/user-attachments/assets/95f453c7-9d74-4706-8f93-d33850749adf" />
+
+### 4. Phase 3: Agentic RAG Data Auditor & Dual Tool-Calling Output
+<img width="1307" height="568" alt="Screenshot 2026-12-04 005337" src="https://github.com/user-attachments/assets/3e3a673f-ea08-4c2e-83df-4c129174aeaf" />
+
+
+
+
+
