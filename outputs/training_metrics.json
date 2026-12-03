@@ -1,0 +1,18 @@
+{
+    "model_architecture": "RoboticArmDetectorNet (Custom 9-layer Residual CNN)",
+    "dataset_split": {"train_samples": 124, "val_samples": 31, "total_images": 155},
+    "hyperparameters": {"optimizer": "AdamW", "lr": 0.001, "batch_size": 16, "early_stopping_patience": 7},
+    "results": {
+        "best_epoch": 17,
+        "stopped_epoch": 24,
+        "best_val_loss": 0.5689,
+        "best_val_iou": 0.4655,
+        "val_classification_accuracy": 1.0
+    },
+    "epoch_history": [
+        {"epoch": 1, "train_loss": 1.3596, "val_loss": 0.7215, "val_iou": 0.3303},
+        {"epoch": 8, "train_loss": 0.5493, "val_loss": 0.6624, "val_iou": 0.3895},
+        {"epoch": 17, "train_loss": 0.4861, "val_loss": 0.5689, "val_iou": 0.4655},
+        {"epoch": 24, "train_loss": 0.4813, "val_loss": 0.5742, "val_iou": 0.4589}
+    ]
+}
