@@ -143,6 +143,7 @@ python llm_auditor.py
 5. Training Performance            Best Val Loss: 0.5689 (Epoch 17) | Early Stopping: Epoch 24 | Best Val IoU: 0.4655 | Val Acc: 100.0%
 
 ----------------------------------------------------------------------------------------------------
+```
 ## 6.End-to-End Demo Run (Logged Outputs)
 
 ![Phase 1 Logs](Screenshot%202026-12-04%20004700.png)
