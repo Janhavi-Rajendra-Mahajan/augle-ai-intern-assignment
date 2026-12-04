@@ -145,4 +145,7 @@ python llm_auditor.py
 ----------------------------------------------------------------------------------------------------
 ## 6.End-to-End Demo Run (Logged Outputs)
 
-### 1. Phase 1: Automated Collection, Auto-Labeling & COCO Schema Validation
+![Phase 1 Logs](Screenshot%202026-12-04%20004700.png)
+![Phase 2 DataLoader](Screenshot%202026-12-04%20004915.png)
+![Phase 2 Training](Screenshot%202026-12-04%20005025.png)
+![Phase 3 RAG Auditor](Screenshot%202026-12-04%20005337.png)
